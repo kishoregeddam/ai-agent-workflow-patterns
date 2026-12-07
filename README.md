@@ -12,6 +12,10 @@ A from-scratch implementation of the five foundational agent workflow patterns i
 | Orchestrator-Worker | `src/patterns/orchestrator-worker.ts` | Decompose a goal, delegate subtasks to workers, merge results |
 | Evaluator-Optimizer | `src/patterns/evaluator-optimizer.ts` | Draft, evaluate, and iteratively improve with a bounded loop |
 
+## Assessment: Workflow vs. Agent Decision Memo
+
+See [docs/DECISION-MEMO.md](docs/DECISION-MEMO.md) for a one-page decision memo selecting a deterministic workflow for daily test-run and end-of-day results processing, with justification and measurable success metrics.
+
 ## Requirements
 
 - Node.js 20+
@@ -66,6 +70,7 @@ src/
     orchestrator-worker.ts
     evaluator-optimizer.ts
 docs/
+  DECISION-MEMO.md
   PATTERNS.md
   EXECUTION.md
   REFLECTION.md
