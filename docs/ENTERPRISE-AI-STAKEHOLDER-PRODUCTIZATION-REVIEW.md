@@ -17,17 +17,17 @@ Influence is the ability to enable, constrain or stop the initiative; interest i
 
 | Stakeholder | Influence / interest | Benefits sought | Concerns and likely resistance | Engagement priority |
 |---|---|---|---|---|
-| Executive sponsor / investment committee | High / High | Productivity, service quality, strategic capability, ROI | Unclear benefits, cost, reputational or regulatory exposure; may withdraw funding | Manage closely; monthly value/risk review |
-| Business leaders / process owners | High / High | Faster work, consistent answers, capacity | Workflow disruption, unclear accountability, benefits outside their unit | Co-own use cases and benefits; fortnightly review |
-| Frontline users / knowledge workers | Medium individually, High collectively / High | Less searching, faster answers, easier access to approved knowledge | Wrong/stale answers, surveillance, extra steps, job concerns | Co-design and test; champions and office hours |
-| IT / architecture | High / Medium–High | Reusable, supportable platform | Integration debt, scale, vendor lock-in, unclear ownership | Weekly design review; architecture sign-off |
-| Security, privacy, legal, risk | High / Medium–High | Controlled data use and auditability | Data leakage, access failure, prompt injection, unsupported claims | Involve at discovery; formal release approval |
-| Product, design, data science | High / High | Reusable product and clear roadmap | Feature sprawl, weak research, fragmented ownership, model drift | Single accountable product lead; weekly review |
-| Operations / service desk | Medium–High / Medium–High | Predictable service, clear support | Unfunded tickets, unclear incident routing, brittle runbooks | Co-design service model and escalation |
-| HR / learning / change network | Medium / High | Skills and supported transition | Training measured as attendance; workforce anxiety | Role-based learning and manager coaching |
-| Procurement / finance | High / Medium | Spend and contract control | Variable inference cost, licensing, supplier dependency | Stage-gated business case and unit economics |
+| Executive sponsor | High / High | Productivity, quality, ROI | Unclear value, cost and exposure | Monthly value/risk review |
+| Business owners | High / High | Faster work, consistent answers | Disruption, unclear accountability | Co-own use cases; fortnightly review |
+| Frontline users | Medium individually, high collectively / High | Faster access to approved knowledge | Trust, surveillance, extra steps, job concerns | Co-design; champions and office hours |
+| IT / architecture | High / Medium–High | Reusable platform | Integration, scale, lock-in | Weekly design review |
+| Security / privacy / legal | High / Medium–High | Safe data use, auditability | Leakage, access failure, prompt injection | Early review; release approval |
+| Product / design / data | High / High | Reusable product, clear roadmap | Feature sprawl, weak research, model drift | One product lead; weekly review |
+| Operations / service desk | Medium–High / Medium–High | Predictable service | Support burden, unclear routing | Co-design support model |
+| HR / change network | Medium / High | Skills, supported transition | Attendance-only training, workforce anxiety | Role-based learning |
+| Finance / procurement | High / Medium | Spend control | Inference cost, licensing, supplier risk | Stage-gated business case |
 
-**Priority interpretation:** Closely manage the sponsor, business owners, IT and control functions because they control funding, workflow access and risk acceptance. Deeply involve frontline users even when their formal authority is lower: collective non-use can defeat adoption. Engage finance and operations early to expose hidden run costs. Treat resistance as evidence to investigate—often it signals poor utility, trust, workflow fit or incentives rather than unwillingness to change.
+**Priority interpretation:** Manage sponsor, business owners, IT and control functions closely. Involve frontline users deeply: collective non-use can defeat adoption. Engage finance and operations early to expose run costs. Treat resistance as evidence of poor utility, trust, workflow fit or incentives—not automatically as unwillingness.
 
 ## 2. Engagement and communication plan
 
@@ -45,7 +45,7 @@ Influence is the ability to enable, constrain or stop the initiative; interest i
 
 ## 3. Change and adoption scorecard
 
-Set baselines before rollout; segment results by role, unit and use case; publish definitions and denominators. The scorecard combines ADKAR-style readiness and proficiency with actual usage and business outcomes. Prosci distinguishes change-management performance, individual adoption and organizational results; training completion alone does not demonstrate proficiency.
+Baseline by role, unit and use case; publish definitions and denominators. Combine ADKAR readiness/proficiency with usage and outcomes. Prosci distinguishes change activity, individual adoption and organizational results; training completion is not proficiency.
 
 | Dimension | Measure | Proposed pilot target | Owner / cadence |
 |---|---|---:|---|
@@ -60,21 +60,21 @@ Set baselines before rollout; segment results by role, unit and use case; publis
 | Process compliance | Sampled tasks following data, review and recordkeeping rules | ≥95%; zero critical violations | Risk + process owner / monthly |
 | Business value | Verified time, cycle time, quality/rework or cost vs baseline | ≥15% improvement in one primary outcome, quality non-inferior | Business owner / monthly |
 
-Targets are hypotheses, not enterprise benchmarks. Measure task volume, time, quality and cost before claiming ROI. Time released is not automatically cash savings; finance must approve the conversion method. Pair speed with quality and workload checks.
+Targets are hypotheses. Baseline task volume, time, quality and cost before claiming ROI. Time released is not automatically cash savings; finance approves conversion. Pair speed with quality.
 
 ## 4. Productization strategy and readiness
 
-**Target users and value proposition.** Start with employees who repeatedly search approved policies, procedures and operational guidance. Promise faster discovery of permission-aware information with source references—not guaranteed correctness or autonomous decisions. Select 2–3 workflows by user pain, frequency, content quality, measurable baseline, risk and integration effort.
+**Target users/value.** Start with employees repeatedly searching approved policies and procedures. Promise faster permission-aware discovery with source references—not guaranteed correctness or autonomous decisions. Select 2–3 workflows by pain, frequency, content quality, baseline, risk and integration effort.
 
-**MVP/core offering.** Include authenticated access; role/document-level permissions; retrieval from a curated corpus; answer citations and source freshness; uncertainty/abstention; feedback and error reporting; usage/quality telemetry; admin controls; and an auditable support route. Defer unrestricted connectors, autonomous actions, high-impact decisions and one-off custom features.
+**MVP.** Provide authenticated access, document permissions, curated retrieval, citations/source freshness, abstention, feedback, telemetry, admin controls and support. Defer unrestricted connectors, autonomous actions, high-impact decisions and one-off custom features.
 
-**Service boundaries.** The assistant supports information retrieval and routine tasks; it does not replace policy owners or professional advice, override access controls, make binding employment/customer eligibility decisions, or execute irreversible actions without separately approved human authorization. Unsupported requests should abstain or route to an accountable person.
+**Service boundaries.** The assistant supports information retrieval; it does not replace experts, override permissions, make binding employment/customer decisions or execute irreversible actions without human authorization. Unsupported requests abstain or route to an owner.
 
-**Onboarding and support.** Use cohort onboarding: manager briefing, role-based practice, source-checking guidance and error reporting. Provide in-product help, known issues, champions and office hours. Define L1 service desk, L2 platform/data, L3 product/engineering and direct security escalation. Agree service hours, response targets, availability and retention before launch.
+**Onboarding/support.** Provide manager briefings, role-based practice, source-checking, in-product help, champions and office hours. Define L1 service desk, L2 platform/data, L3 product/engineering and security escalation. Agree hours, response targets and retention before launch.
 
-**Governance and operations.** Establish an AI product council spanning business, product, IT, security/privacy, legal/risk and operations. Maintain an inventory of models, datasets, connectors, owners, intended/prohibited uses and risk tier. Require data classification, least privilege, encryption, retention/deletion, audit logs, vendor review, prompt-injection and exfiltration tests, evaluation sets, human oversight, incident response, rollback and change approval. Monitor groundedness, citation validity, retrieval coverage, harmful output, latency, availability, drift, feedback and cost per successful task. Reassess material model, corpus, connector or use-case changes.
+**Governance.** Create a council spanning business, product, IT, security, legal/risk and operations. Inventory models, data, connectors, owners, intended/prohibited uses and risk tiers. Require classification, least privilege, encryption, retention, audit, vendor review, prompt-injection tests, evaluations, human oversight, incident response, rollback and change approval. Monitor groundedness, citations, harmful output, latency, availability, drift and cost. Reassess material changes.
 
-**Funding.** Fund a durable product team, not a one-time project. Use a centrally funded shared foundation plus business-unit allocation for incremental connectors, content curation and support. Track model/inference, retrieval, licenses, integration, security, evaluation, support and change costs. Begin with showback; consider chargeback only when attribution and unit economics are reliable. Continue investment when verified risk-adjusted benefits justify total cost.
+**Funding.** Fund a durable product team. Centrally fund shared foundations; allocate incremental connectors, content and support to business units. Track inference, retrieval, licenses, integration, security, evaluation and change costs. Start with showback; charge back only when attribution is reliable. Continue when risk-adjusted benefits justify total cost.
 
 **Readiness judgement: AMBER / CONDITIONAL.** Technical promise is established by the scenario, but validated demand, proficiency, operating ownership, governance approval, repeatable economics and service readiness are not. The initiative is ready for a time-boxed validation and hardening phase—not enterprise-wide scale. This is consistent with product lifecycle practice: discovery, prioritization, testing, launch and post-launch learning are continuing disciplines, not a one-time pilot exit.
 
@@ -90,7 +90,7 @@ Targets are hypotheses, not enterprise benchmarks. Measure task volume, time, qu
 
 ## Conclusion
 
-Treat this as a product and organizational change, not a technology deployment. Align executives and business owners on measurable outcomes, involve frontline users in workflow design, include control functions from discovery, and fund an operating model before scaling. The decision now is to fund validation and productization—not to declare enterprise readiness.
+Treat this as product and organizational change, not a technology deployment. Align leaders on outcomes, involve users in workflow design, include control functions early and fund operations before scaling. Fund validation—not an enterprise-wide launch.
 
 ## References
 
