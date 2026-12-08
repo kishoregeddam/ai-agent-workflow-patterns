@@ -12,9 +12,22 @@ A from-scratch implementation of the five foundational agent workflow patterns i
 | Orchestrator-Worker | `src/patterns/orchestrator-worker.ts` | Decompose a goal, delegate subtasks to workers, merge results |
 | Evaluator-Optimizer | `src/patterns/evaluator-optimizer.ts` | Draft, evaluate, and iteratively improve with a bounded loop |
 
-## Assessment: Workflow vs. Agent Decision Memo
+## Executive stakeholder demo & productization workshop
 
-See [docs/DECISION-MEMO.md](docs/DECISION-MEMO.md) for a one-page decision memo selecting a deterministic workflow for daily test-run and end-of-day results processing, with justification and measurable success metrics.
+The selected business use case is daily regression-test execution and end-of-day (EOD) evidence processing. The architecture decision memo recommends a deterministic workflow rather than an autonomous agent for this predictable, control-sensitive process.
+
+**Start here:**
+1. [One-page executive summary](docs/EXECUTIVE-SUMMARY.md) — recommendation and readiness snapshot.
+2. [Executive demo deck and 6-minute script](docs/EXECUTIVE-DEMO.md) — presentation artifact, walkthrough, evidence boundaries, and live-demo checklist.
+3. [Productization workshop facilitator guide](docs/WORKSHOP-FACILITATOR-GUIDE.md) — 30-minute agenda and expected outputs.
+4. [Stakeholder feedback and decision log](docs/STAKEHOLDER-FEEDBACK-LOG.md) — capture feedback, objections, decisions, and follow-ups.
+5. [Productization plan](docs/PRODUCTIZATION-PLAN.md) — scope, release gates, onboarding, adoption, metrics, support, operations, risks, dependencies, mitigations, and backlog.
+
+**Evidence transparency:** The demo is a high-fidelity presentation walkthrough. No live stakeholder session, recording, production integration, or pilot metric is claimed. The feedback log is a ready-to-use template until a real workshop is held. Proposed metrics are targets, not achieved results.
+
+## Assessment: Workflow vs. AI Agent Decision Memo
+
+See [docs/DECISION-MEMO.md](docs/DECISION-MEMO.md) for the architecture decision and measurable success metrics.
 
 ## Requirements
 
@@ -74,6 +87,11 @@ docs/
   PATTERNS.md
   EXECUTION.md
   REFLECTION.md
+  EXECUTIVE-DEMO.md
+  EXECUTIVE-SUMMARY.md
+  WORKSHOP-FACILITATOR-GUIDE.md
+  STAKEHOLDER-FEEDBACK-LOG.md
+  PRODUCTIZATION-PLAN.md
 ```
 
 ## Design notes
@@ -93,5 +111,9 @@ Keep API keys in `.env`; never commit the file. Review model-generated plans and
 - [AI SDK documentation](https://ai-sdk.dev/docs/introduction)
 - [AI SDK Core](https://ai-sdk.dev/docs/ai-sdk-core/overview)
 - [AI SDK 6 migration guide](https://ai-sdk.dev/docs/migration-guides/migration-guide-6-0)
+- [Scrum Guide — Sprint Review](https://scrumguides.org/scrum-guide.html)
+- [SAFe System Demo](https://framework.scaledagile.com/system-demo/)
+- [Prosci ADKAR](https://www.prosci.com/methodology/adkar)
+- [Google HEART metrics](https://research.google/pubs/measuring-the-user-experience-on-a-large-scale-user-centered-metrics-for-web-applications/)
+- [Aha! product launch checklist](https://www.aha.io/roadmapping/guide/release-management/what-is-a-good-product-launch-checklist)
 
-See [docs/PATTERNS.md](docs/PATTERNS.md) for detailed walkthroughs, [docs/EXECUTION.md](docs/EXECUTION.md) for run instructions and log capture, and [docs/REFLECTION.md](docs/REFLECTION.md) for lessons learned.
